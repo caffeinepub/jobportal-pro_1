@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300..700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Cream/Sand base - sophisticated neutral */
+    --background: 0.97 0.015 75;
+    --foreground: 0.25 0.02 145;
+    /* Elevated surfaces with warm tint */
+    --card: 0.99 0.01 80;
+    --card-foreground: 0.25 0.02 145;
+    --popover: 0.99 0.01 80;
+    --popover-foreground: 0.25 0.02 145;
+    /* Deep forest green - trustworthy, growth */
+    --primary: 0.42 0.08 165;
+    --primary-foreground: 0.99 0.01 80;
+    /* Muted green for secondary actions */
+    --secondary: 0.88 0.03 155;
+    --secondary-foreground: 0.35 0.04 160;
+    /* Warm sand muted states */
+    --muted: 0.92 0.02 75;
+    --muted-foreground: 0.55 0.015 145;
+    /* Warm amber accent - opportunity */
+    --accent: 0.75 0.15 65;
+    --accent-foreground: 0.25 0.02 145;
+    /* Error red */
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.99 0.01 80;
+    /* Borders and inputs */
+    --border: 0.88 0.02 75;
+    --input: 0.88 0.02 75;
+    --ring: 0.42 0.08 165;
+    /* Status colors for applications */
+    --success: 0.65 0.15 145;
+    --warning: 0.70 0.18 55;
+    --info: 0.60 0.12 235;
+    /* Chart colors */
+    --chart-1: 0.42 0.08 165;
+    --chart-2: 0.75 0.15 65;
+    --chart-3: 0.60 0.12 235;
+    --chart-4: 0.65 0.15 145;
+    --chart-5: 0.55 0.22 25;
+    /* Sidebar - darker green tint */
+    --sidebar: 0.96 0.02 160;
+    --sidebar-foreground: 0.30 0.03 155;
+    --sidebar-primary: 0.42 0.08 165;
+    --sidebar-primary-foreground: 0.99 0.01 80;
+    --sidebar-accent: 0.88 0.03 155;
+    --sidebar-accent-foreground: 0.35 0.04 160;
+    --sidebar-border: 0.88 0.02 160;
+    --sidebar-ring: 0.42 0.08 165;
+  }
+
+  .dark {
+    /* Deep charcoal with green undertone */
+    --background: 0.18 0.02 155;
+    --foreground: 0.95 0.01 80;
+    /* Elevated surfaces */
+    --card: 0.22 0.025 155;
+    --card-foreground: 0.95 0.01 80;
+    --popover: 0.24 0.025 155;
+    --popover-foreground: 0.95 0.01 80;
+    /* Brighter green for dark mode */
+    --primary: 0.68 0.13 160;
+    --primary-foreground: 0.18 0.02 155;
+    /* Secondary */
+    --secondary: 0.28 0.03 160;
+    --secondary-foreground: 0.95 0.01 80;
+    /* Muted */
+    --muted: 0.26 0.025 155;
+    --muted-foreground: 0.65 0.015 160;
+    /* Accent - warm amber brighter */
+    --accent: 0.78 0.18 60;
+    --accent-foreground: 0.18 0.02 155;
+    /* Destructive */
+    --destructive: 0.60 0.24 22;
+    --destructive-foreground: 0.95 0.01 80;
+    /* Borders */
+    --border: 0.30 0.03 155;
+    --input: 0.28 0.03 155;
+    --ring: 0.68 0.13 160;
+    /* Status colors adjusted for dark */
+    --success: 0.68 0.16 150;
+    --warning: 0.75 0.20 58;
+    --info: 0.65 0.14 240;
+    /* Charts */
+    --chart-1: 0.68 0.13 160;
+    --chart-2: 0.78 0.18 60;
+    --chart-3: 0.65 0.14 240;
+    --chart-4: 0.68 0.16 150;
+    --chart-5: 0.60 0.24 22;
+    /* Sidebar */
+    --sidebar: 0.20 0.025 155;
+    --sidebar-foreground: 0.90 0.015 160;
+    --sidebar-primary: 0.68 0.13 160;
+    --sidebar-primary-foreground: 0.18 0.02 155;
+    --sidebar-accent: 0.28 0.03 160;
+    --sidebar-accent-foreground: 0.95 0.01 80;
+    --sidebar-border: 0.30 0.03 155;
+    --sidebar-ring: 0.68 0.13 160;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
